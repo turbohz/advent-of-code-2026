@@ -20,13 +20,7 @@ pub fn cookie() -> Result<String,AppError> {
 
 fn main() -> ExitCode {
 
-	let cookie = cookie().unwrap();
-
-	// Tests Creates `cache/` and `inputs/`
-	let _ = aoc_magic!(&cookie, 2024:1:1, |_| "");
-
-	eprintln!("Project configured.");
-	eprintln!("Run `cargo test` to build and submit solutions");
+	eprintln!("Run `cargo test --release --features submit` to build and submit solutions");
 
 	ExitCode::FAILURE
 }

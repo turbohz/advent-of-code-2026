@@ -5,6 +5,7 @@ use aoc_driver::solve::*;
 pub const YEAR:i32 = 2026;
 
 mod day01;
+mod day02;
 
 
 use std::fmt::Display;
